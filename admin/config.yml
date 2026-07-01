@@ -1,0 +1,28 @@
+backend:
+  name: github
+  repo: kriznaaa/pixnom-cms-demo
+  branch: main
+
+media_folder: "images/uploads"
+public_folder: "/images/uploads"
+
+collections:
+  - name: "pages"
+    label: "Pages"
+
+    files:
+      - label: "Hero Section"
+        name: "hero"
+        file: "content/hero.md"
+
+        fields:
+          - { label: "Hero Title", name: "title", widget: "string" }
+          - { label: "Hero Description", name: "description", widget: "text" }
+
+      - label: "About Section"
+        name: "about"
+        file: "content/about.md"
+
+        fields:
+          - { label: "Title", name: "title", widget: "string" }
+          - { label: "Description", name: "description", widget: "markdown" }
